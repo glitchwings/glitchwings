@@ -1,6 +1,2 @@
-![(https://file.garden/adyy2BdfCBC6CoBh/Untitled291_20260619133514.png)
-
-<!--
-
-
+![(https://github.com/glitchwings/glitchwings/blob/main/parrotx2%20@NAMIDAliule.png?raw=true)
 <sup> </ac : @NAMIDAliule>
