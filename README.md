@@ -1,2 +1,2 @@
 <p align="center">
-[prn.cc](https://pronouns.cc/@bitrot)
+[prn.cc](https://pronouns.cc/@bitrot/)
