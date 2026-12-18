@@ -1,2 +1,2 @@
 <p align="center">
-hi
+[prn.cc](https://pronouns.cc/@bitrot)
