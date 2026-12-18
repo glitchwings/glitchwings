@@ -1,2 +1,3 @@
 <div align="center">
-[prn.cc](https://pronouns.cc/@bitrot/)
+<a href="https://pronouns.cc/@bitrot"> prn </a>
+<!-- or -->
